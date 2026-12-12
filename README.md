@@ -10,8 +10,8 @@ I experiment with language models, build AI-native applications, and turn ideas 
 
 ## Building
 
-- **[SenderWire](https://senderwire.com)** — Cloud infrastructure for startups. Compute, on-demand GPUs, managed Postgres, and S3-compatible storage with pay-as-you-go pricing.
-- **[OXPID](https://oxpid.in)** — Small models, tuned in the open. Open-weight models fine-tuned for narrow tasks, with every run, adapter, and eval published.
+- **[SenderWire](https://senderwire.com)** — Android social app for real-life meetups and shared event photo walls ("plan it, go, keep the photos"), with Public, Private Club, and Just Us spaces.
+- **[OXPID](https://oxpid.in)** — Mobile-first Personal Intelligence combining conversational AI with a background task-execution agent, built with human-in-the-loop approval gates and plain-language activity logs.
 
 ## Projects
 
