@@ -2,7 +2,7 @@
 
 Building what shouldn't exist yet. AI systems, LLM research, developer infrastructure.
 
-[GitHub](https://github.com/threatthriver) · [LinkedIn](https://linkedin.com/in/aniket-kumar-59764025b/) · [X](https://x.com/AniketKuma17903) · [Hugging Face](https://huggingface.co/Threatthriver) · aniket@senderwire.com
+[GitHub](https://github.com/threatthriver) · [LinkedIn](https://linkedin.com/in/aniket-kumar-59764025b/) · [X](https://x.com/AniketKuma17903) · [Hugging Face](https://huggingface.co/Threatthriver) · 
 
 ## About
 
