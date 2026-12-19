@@ -1,30 +1,44 @@
-# Aniket Kumar
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <img src="./assets/header-light.svg" alt="Aniket Kumar — AI Engineer & Founder" width="100%" />
+</picture>
 
-Building what shouldn't exist yet. AI systems, LLM research, developer infrastructure.
+<br />
 
-[GitHub](https://github.com/threatthriver) · [LinkedIn](https://linkedin.com/in/aniket-kumar-59764025b/) · [X](https://x.com/AniketKuma17903) · [Hugging Face](https://huggingface.co/Threatthriver) · 
+### Today
 
-## About
+Currently building [SenderWire](https://senderwire.com) and [OXPID](https://oxpid.in) out of Ranchi, India. I train small language models on tight budgets, write reinforcement learning code for reasoning, and turn the results into products people use every day.
 
-I experiment with language models, build AI-native applications, and turn ideas into working systems, usually from first principles.
+<br />
 
-## Building
+### Projects
 
-- **[SenderWire](https://senderwire.com)** — Android social app for real-life meetups and shared event photo walls ("plan it, go, keep the photos"), with Public, Private Club, and Just Us spaces.
-- **[OXPID](https://oxpid.in)** — Mobile-first Personal Intelligence combining conversational AI with a background task-execution agent, built with human-in-the-loop approval gates and plain-language activity logs.
+[**SenderWire**](https://senderwire.com)<br />
+Android social app for real-life meetups and shared event photo walls ("plan it, go, keep the photos"), with Public, Private Club, and Just Us spaces.
 
-## Projects
+[**OXPID**](https://oxpid.in)<br />
+Mobile-first Personal Intelligence combining conversational AI with a background task-execution agent, built with human-in-the-loop approval gates and plain-language activity logs.
 
-- **[Qwen3-0.6B LoRA](https://huggingface.co/Threatthriver/qwen3-0.6b-alpaca-lora)** — LoRA fine-tuning on Qwen3-0.6B.
-- **[Research archive](https://github.com/threatthriver?tab=repositories)** — Model behavior, fine-tuning, and emerging AI techniques.
+[**slm-rl**](https://github.com/threatthriver/slm-rl)<br />
+Frontier reinforcement-learning framework and cognition studio for small language models — SmolLM2, LoRA, CSAO, GRPO, and self-play, optimised for Apple Silicon MPS.
 
-## Stack
+[**Qwen3-0.6B LoRA**](https://huggingface.co/Threatthriver/qwen3-0.6b-alpaca-lora)<br />
+LoRA fine-tuning on Qwen3-0.6B.
 
-Python · PyTorch · TypeScript · Node.js · React · Next.js · PostgreSQL · Docker · AWS · Linux
+[**Research archive**](https://github.com/threatthriver?tab=repositories)<br />
+Model behavior, fine-tuning, and emerging AI techniques.
 
-## Contributions
+<br />
+
+### Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/threatthriver/threatthriver/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/threatthriver/threatthriver/output/snake.svg" alt="Snake eating the contribution graph" width="100%" />
 </picture>
+
+<br />
+
+### More
+
+You can see more of my work on [X](https://x.com/aniketkumarhq), my code on [GitHub](https://github.com/threatthriver), models on [Hugging Face](https://huggingface.co/Threatthriver), or connect on [LinkedIn](https://www.linkedin.com/in/anikethq/).
